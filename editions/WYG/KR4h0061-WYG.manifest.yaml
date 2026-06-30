@@ -1,0 +1,272 @@
+canonical_identifier: bkk:krp/KR4h0061/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4h0061/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 文選補遺
+  date: '2015-08-25 00:34:18.103274'
+  source:
+    repository: kanripo
+    path: KR4h0061
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4h0061_000-WYG.yaml, hash: 'sha256:d3c13928231fa0258291411e3f89d293591e0d2a12f59a70697becefbaeb4399'}
+  - {seq: 1, filename: KR4h0061_001-WYG.yaml, hash: 'sha256:1dabbfa6cd13a2b6a7fa42d673a14a90b9a1112385afaaaaa5d9fd9a6502b72d'}
+  - {seq: 2, filename: KR4h0061_002-WYG.yaml, hash: 'sha256:5cad383faa87d83eb8fd76127fe39370dbb20e33a8ae41ef83bdbb56ec121bfc'}
+  - {seq: 3, filename: KR4h0061_003-WYG.yaml, hash: 'sha256:19419559003f44c6e671964066f2c8305afc81a4f89612bfa0eb71556f71293f'}
+  - {seq: 4, filename: KR4h0061_004-WYG.yaml, hash: 'sha256:aff29f0fb47f9e9dc8e71167a982dd1c57045615965738b5d95e696b14201b10'}
+  - {seq: 5, filename: KR4h0061_005-WYG.yaml, hash: 'sha256:a277fe1be02a161b5e8521366c730d781c0402fc0c9f6a87cfa94c7abfc3d230'}
+  - {seq: 6, filename: KR4h0061_006-WYG.yaml, hash: 'sha256:fff5256e7f9d0be8e0b54b4d8b5e24a2550afe61bdc9dc8e29fae4724bc1a23c'}
+  - {seq: 7, filename: KR4h0061_007-WYG.yaml, hash: 'sha256:7ed0d448c043def0b893d9a764c9367beb2f72abad91c21e657f5c1cba4bad70'}
+  - {seq: 8, filename: KR4h0061_008-WYG.yaml, hash: 'sha256:34c35eb9c6b856d64ccfd4c8d288131682bfb1f7f6321ad48a8f302642491e2e'}
+  - {seq: 9, filename: KR4h0061_009-WYG.yaml, hash: 'sha256:d38ea7a0fb253617f97a044ce848dae23e89879d9fba00b24ccf41a987ac9e61'}
+  - {seq: 10, filename: KR4h0061_010-WYG.yaml, hash: 'sha256:d04354c07e268b6d29e2feaa0eaaf36dc7f772f4ae07d707b199acf6ed8582ce'}
+  - {seq: 11, filename: KR4h0061_011-WYG.yaml, hash: 'sha256:d23492999c6333e28aea1128c944e8e25174440faa599a3e27833c87535ed6fb'}
+  - {seq: 12, filename: KR4h0061_012-WYG.yaml, hash: 'sha256:565562d668804d6f9071aa4628883af04ca3b642f15e5071158229f45b29030d'}
+  - {seq: 13, filename: KR4h0061_013-WYG.yaml, hash: 'sha256:f559339457ede7a89d5f9cd909f909e2ea8c094d734c453a9abda07d7336dfc0'}
+  - {seq: 14, filename: KR4h0061_014-WYG.yaml, hash: 'sha256:de8607b8b0557aa847f7bc5e0e9e7cb740206c607ecf2b70ddd14ea46caf0ed4'}
+  - {seq: 15, filename: KR4h0061_015-WYG.yaml, hash: 'sha256:594be14473d4ed31405f5e258e13c3e5fa66de2098a57db190e79a442a4176c5'}
+  - {seq: 16, filename: KR4h0061_016-WYG.yaml, hash: 'sha256:fcfe4a9e3cd3913acc9c20d73e1fc2a87f1fe249a06802f6d33823d3b8ae7a62'}
+  - {seq: 17, filename: KR4h0061_017-WYG.yaml, hash: 'sha256:a266d4a9b2c560f425447fcc41dd13f4c3d5220c668838fd969006ef824d2ce3'}
+  - {seq: 18, filename: KR4h0061_018-WYG.yaml, hash: 'sha256:ef1fb10d162069c1d940874d49e8d9fd7d530728ffdbcf11b59228abaf05cf93'}
+  - {seq: 19, filename: KR4h0061_019-WYG.yaml, hash: 'sha256:ceeafaf9f51e0eae4433571ced4953ec5a8bfbc1e22f2a08f0518a53e07e9d44'}
+  - {seq: 20, filename: KR4h0061_020-WYG.yaml, hash: 'sha256:7e45c5813f3b829cbcd7a848a26ab4fe6b6e289a41376b2e976398364f8949ea'}
+  - {seq: 21, filename: KR4h0061_021-WYG.yaml, hash: 'sha256:5a2609a99b62089f99fa2677bcdd4ada102871f3f55d11e78a394000dac5d918'}
+  - {seq: 22, filename: KR4h0061_022-WYG.yaml, hash: 'sha256:a7074f743f994ac6ccf4463527616a3eaa6b7785ad0e23519e3f9dab912804e4'}
+  - {seq: 23, filename: KR4h0061_023-WYG.yaml, hash: 'sha256:7203726b5aa4ce30f583810689c0a487e8462ebc4089e7cc2e26b72dadd50354'}
+  - {seq: 24, filename: KR4h0061_024-WYG.yaml, hash: 'sha256:a48239546343fd4143a6fa10f53cd36831648a6e58f8ef993ca13c74d88bbd3f'}
+  - {seq: 25, filename: KR4h0061_025-WYG.yaml, hash: 'sha256:977ae3e006425260a3470ca872681563388b49d1b45248733e06aea253aff86c'}
+  - {seq: 26, filename: KR4h0061_026-WYG.yaml, hash: 'sha256:e213aea4d3a8163d60aaf4074d24de335a2286acd6cae4a39b40b3a905c9c6cb'}
+  - {seq: 27, filename: KR4h0061_027-WYG.yaml, hash: 'sha256:8007adab63de270414e16337094fea933f855d1b90b96a22d852213abb65536b'}
+  - {seq: 28, filename: KR4h0061_028-WYG.yaml, hash: 'sha256:1feb0089a909fea754290adbab6a2356d8ad852a7c95914734371dd2529d77bc'}
+  - {seq: 29, filename: KR4h0061_029-WYG.yaml, hash: 'sha256:95fc4a95f9233cc86da03a408525e38e9eb1139a9b07b4230f9121d9f6a2cc41'}
+  - {seq: 30, filename: KR4h0061_030-WYG.yaml, hash: 'sha256:18944cb4365e22878824d12b11d06d0f4fc677649a6ac17c554ab0c281882d9b'}
+  - {seq: 31, filename: KR4h0061_031-WYG.yaml, hash: 'sha256:5ea1ba232780d9c4710c169423b04c74414e65f1f34372fe99678af0a8f2d165'}
+  - {seq: 32, filename: KR4h0061_032-WYG.yaml, hash: 'sha256:c2c601b73f6f07be8a896a6f9bf25648b2a1c41d64e8d7d581bc57dc80091264'}
+  - {seq: 33, filename: KR4h0061_033-WYG.yaml, hash: 'sha256:7455836e6dc50d7a78f2f6696b56e276d269b73b9a22a0086b7cfeebca6774e6'}
+  - {seq: 34, filename: KR4h0061_034-WYG.yaml, hash: 'sha256:1db39827dc76ada6d3d1b54c605a954690e8f2b08b1fcfe50e3f48c9e904ca4c'}
+  - {seq: 35, filename: KR4h0061_035-WYG.yaml, hash: 'sha256:4a59bd51853f0ef7ad021ec86183e08c8dbe6c8cc48439ece4494e351835d6d3'}
+  - {seq: 36, filename: KR4h0061_036-WYG.yaml, hash: 'sha256:9c0d768feb5d3cd046076d5fe0b7fb38edca6ea0d11c3448f0748f118e27c66e'}
+  - {seq: 37, filename: KR4h0061_037-WYG.yaml, hash: 'sha256:f705237416bc70d4a8c20d429bf147fc0ef9660a093c49c8c142ce16570cc344'}
+  - {seq: 38, filename: KR4h0061_038-WYG.yaml, hash: 'sha256:095596ade131b4f4483706a9ae73ec533aa61a89a11eda4d1cb6a214da835828'}
+  - {seq: 39, filename: KR4h0061_039-WYG.yaml, hash: 'sha256:bc9442d91c56552edb110149ba8b9dd9720a7c626021dfd3e87b32eacc963332'}
+  - {seq: 40, filename: KR4h0061_040-WYG.yaml, hash: 'sha256:9e30346759520b70c5fa8f4947cb6515c8de305acacdd1686500c17d2b79490a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4h0061_000-WYG.markers.yaml, hash: 'sha256:aeffd091abc2532c46823bdf526f8b9c0dbd5776c0fdf4563fa9c46dda289bfc'}
+  - {seq: 1, role: markers, filename: assets/KR4h0061_001-WYG.markers.yaml, hash: 'sha256:01cb80a6b7d4d0d8f9cd1fddccc191a78836bb22989d0817848f8c0822e09419'}
+  - {seq: 2, role: markers, filename: assets/KR4h0061_002-WYG.markers.yaml, hash: 'sha256:57c0e448fdec97b69fa1b403e438bc6917132513ffa5c2b4c498fb4a5e3e17bd'}
+  - {seq: 3, role: markers, filename: assets/KR4h0061_003-WYG.markers.yaml, hash: 'sha256:0d20494c58d76cab5a782010c0a8d1532bcc02219c34ee478716c8922f717d1a'}
+  - {seq: 4, role: markers, filename: assets/KR4h0061_004-WYG.markers.yaml, hash: 'sha256:19dacc1890e404cca5af54059ebcd9755a60c8298d65a34abb217d0831c88049'}
+  - {seq: 5, role: markers, filename: assets/KR4h0061_005-WYG.markers.yaml, hash: 'sha256:4153aded474a62afed916754d9e243f5019cccb24a14ab56f31195b20f703a68'}
+  - {seq: 6, role: markers, filename: assets/KR4h0061_006-WYG.markers.yaml, hash: 'sha256:2ee191613de122ba15c7095ec7049597cfc394d92048a7acb497b3a08fc65a65'}
+  - {seq: 7, role: markers, filename: assets/KR4h0061_007-WYG.markers.yaml, hash: 'sha256:b6e47208c18d729aa6248ed6d255b697b49367087e521254f71847bec10f46c3'}
+  - {seq: 8, role: markers, filename: assets/KR4h0061_008-WYG.markers.yaml, hash: 'sha256:3f53bfe01e217df82e95a95ef7735334b61deba19ec323ae764da9c7741795ba'}
+  - {seq: 9, role: markers, filename: assets/KR4h0061_009-WYG.markers.yaml, hash: 'sha256:7a9e16738aba3e8107aa10d375e3fc582612c686b1cad3a3c0a11707f88fabed'}
+  - {seq: 10, role: markers, filename: assets/KR4h0061_010-WYG.markers.yaml, hash: 'sha256:045c6fb2012f20325667c1c90ac53f09b3e15f4d4d0cccb9319729ae290346db'}
+  - {seq: 11, role: markers, filename: assets/KR4h0061_011-WYG.markers.yaml, hash: 'sha256:ffa9956c0e0d5cb9a0d17e223cd99cf765608ffdc4e51a0aaa9b804a025bd00b'}
+  - {seq: 12, role: markers, filename: assets/KR4h0061_012-WYG.markers.yaml, hash: 'sha256:6a9b68f674e25a46c7df312028f4d936e2dbabd13f23b06afe020ac9c2933878'}
+  - {seq: 13, role: markers, filename: assets/KR4h0061_013-WYG.markers.yaml, hash: 'sha256:77fbf95afa53cbb4b960dd84ddf4317ee88a53caf9bfd74b7453d33bffbac280'}
+  - {seq: 14, role: markers, filename: assets/KR4h0061_014-WYG.markers.yaml, hash: 'sha256:d4867ca2651b880ecca1aff388a63057439b77ee21c63d26762e7de9bda11566'}
+  - {seq: 15, role: markers, filename: assets/KR4h0061_015-WYG.markers.yaml, hash: 'sha256:49abeaa59e4e9e6620e9e0f96947218179b642a09bf766d051f9284420ac323e'}
+  - {seq: 16, role: markers, filename: assets/KR4h0061_016-WYG.markers.yaml, hash: 'sha256:42da85275702a25cecbbfdaf6240023194080594934c31397dcd05c5df3ee379'}
+  - {seq: 17, role: markers, filename: assets/KR4h0061_017-WYG.markers.yaml, hash: 'sha256:061c8381e8dcf3088b0e346f6c87b2286b3042825204c552c6032a9850ce398c'}
+  - {seq: 18, role: markers, filename: assets/KR4h0061_018-WYG.markers.yaml, hash: 'sha256:a9d9dd419b03061745da5e482068e9bcd7a26701cfb31e8adb6aa25e3c47b566'}
+  - {seq: 19, role: markers, filename: assets/KR4h0061_019-WYG.markers.yaml, hash: 'sha256:0b8ed118733389f6e5c705c8ad556a9c8386220ac3a3e92448dcdde83efa73b9'}
+  - {seq: 20, role: markers, filename: assets/KR4h0061_020-WYG.markers.yaml, hash: 'sha256:abfcac1c17dc8dd463813cb1dbd6f714038eb090e8dbc619c239b7690631c3b1'}
+  - {seq: 21, role: markers, filename: assets/KR4h0061_021-WYG.markers.yaml, hash: 'sha256:da135cc09475c6c6f5228556eea73fe48b3f5bc5c84fb074a32382e92cdd1dcc'}
+  - {seq: 22, role: markers, filename: assets/KR4h0061_022-WYG.markers.yaml, hash: 'sha256:d53bb74da09e9a27261c85818f9538e695b39fb369bac7daed358e21f8ba87b7'}
+  - {seq: 23, role: markers, filename: assets/KR4h0061_023-WYG.markers.yaml, hash: 'sha256:3ece57c6fcb45e54dc4ec8e6a85187afe9b9656e1f783a7783637ed1818e4ea6'}
+  - {seq: 24, role: markers, filename: assets/KR4h0061_024-WYG.markers.yaml, hash: 'sha256:d38c3ba28b298cf2ff85f2baa65d721166f194119905fa2ecf85a75cb93593fa'}
+  - {seq: 25, role: markers, filename: assets/KR4h0061_025-WYG.markers.yaml, hash: 'sha256:876eeaebb473228eda37cf4832a21e956a6d2775270759345a46936397691303'}
+  - {seq: 26, role: markers, filename: assets/KR4h0061_026-WYG.markers.yaml, hash: 'sha256:d1f84d99372596b199537b65d5086df3f947e960e63f0e24dbf860fe1352e231'}
+  - {seq: 27, role: markers, filename: assets/KR4h0061_027-WYG.markers.yaml, hash: 'sha256:6b90cdaddc2dc8d3917177c70e2c99216f83ce96e432a4f825a0691a39d512f7'}
+  - {seq: 28, role: markers, filename: assets/KR4h0061_028-WYG.markers.yaml, hash: 'sha256:f401119ada6fee36e243861de8440d1b21fa9b835e99a72e616d9c5f16ae80e2'}
+  - {seq: 29, role: markers, filename: assets/KR4h0061_029-WYG.markers.yaml, hash: 'sha256:8ea601b09f0c73786e91d52b68942c3b98a6bfe0f1614326dd60d2014fd8e23e'}
+  - {seq: 30, role: markers, filename: assets/KR4h0061_030-WYG.markers.yaml, hash: 'sha256:0eb375fde78a17f00a68f375f2d55052ab2e8f63af94d73be73ed37a6aa46e9f'}
+  - {seq: 31, role: markers, filename: assets/KR4h0061_031-WYG.markers.yaml, hash: 'sha256:e2eddd83f269ff8eaffceb4e890cd573ddd09b87edf79c2f62460d07c501a65e'}
+  - {seq: 32, role: markers, filename: assets/KR4h0061_032-WYG.markers.yaml, hash: 'sha256:9b231ca96553f8670a933b2052c9077214c5ab50d4f93b5daa14a67bdb1b5a30'}
+  - {seq: 33, role: markers, filename: assets/KR4h0061_033-WYG.markers.yaml, hash: 'sha256:79d2b242bf067b861b8a6696714a331e29b5a220c39419041542f92bb48fb2bd'}
+  - {seq: 34, role: markers, filename: assets/KR4h0061_034-WYG.markers.yaml, hash: 'sha256:86ed56d9c0004084f633a40282f9dfdfd0006dc45b9cecdc49c38cbb4977c168'}
+  - {seq: 35, role: markers, filename: assets/KR4h0061_035-WYG.markers.yaml, hash: 'sha256:4973d53559826dd7cb85b5a29966feb885e73453a57e7e0e7c3b2ed6e0ab9ae1'}
+  - {seq: 36, role: markers, filename: assets/KR4h0061_036-WYG.markers.yaml, hash: 'sha256:0cc3dede05223e5fa8f8ba52fd620bd1c4c514317bbf4a7ca79f6c56909eeb68'}
+  - {seq: 37, role: markers, filename: assets/KR4h0061_037-WYG.markers.yaml, hash: 'sha256:90951f2b0031965b7876afe193c90eb24ca412c1a95d7fe53a94434d5a71bed0'}
+  - {seq: 38, role: markers, filename: assets/KR4h0061_038-WYG.markers.yaml, hash: 'sha256:97b45e072ec0d34e1f203a8fd1b899c97d6203f5749048ac7aba4faea89887ae'}
+  - {seq: 39, role: markers, filename: assets/KR4h0061_039-WYG.markers.yaml, hash: 'sha256:e3ef1db48bf24a7b262c4891a3a41470974a2aa4c27d8b14621eea61d5ff9f75'}
+  - {seq: 40, role: markers, filename: assets/KR4h0061_040-WYG.markers.yaml, hash: 'sha256:6b7fd87a6dd34ac78c69f3c1deebd40d9c139447e75b9957362d48ec0f101bc5'}
+table_of_contents:
+- ref: {seq: 0, marker_id: KR4h0061_WYG_000-1a, span: [body, 0, 517]}
+  label: 提要
+  type: section
+  level: 1
+- ref: {seq: 0, marker_id: KR4h0061_WYG_000-4a, span: [body, 517, 1105]}
+  label: 原序
+  type: section
+  level: 1
+- ref: {seq: 1, marker_id: KR4h0061_WYG_001-1a, span: [body, 0, 17863]}
+  label: 卷一
+  type: section
+  level: 1
+- ref: {seq: 2, marker_id: KR4h0061_WYG_002-1a, span: [body, 0, 20021]}
+  label: 卷二
+  type: section
+  level: 1
+- ref: {seq: 3, marker_id: KR4h0061_WYG_003-1a, span: [body, 0, 8954]}
+  label: 卷三
+  type: section
+  level: 1
+- ref: {seq: 4, marker_id: KR4h0061_WYG_004-1a, span: [body, 0, 14119]}
+  label: 卷四
+  type: section
+  level: 1
+- ref: {seq: 5, marker_id: KR4h0061_WYG_005-1a, span: [body, 0, 13650]}
+  label: 卷五
+  type: section
+  level: 1
+- ref: {seq: 6, marker_id: KR4h0061_WYG_006-1a, span: [body, 0, 12228]}
+  label: 卷六
+  type: section
+  level: 1
+- ref: {seq: 7, marker_id: KR4h0061_WYG_007-1a, span: [body, 0, 15470]}
+  label: 卷七
+  type: section
+  level: 1
+- ref: {seq: 8, marker_id: KR4h0061_WYG_008-1a, span: [body, 0, 15028]}
+  label: 卷八
+  type: section
+  level: 1
+- ref: {seq: 9, marker_id: KR4h0061_WYG_009-1a, span: [body, 0, 13769]}
+  label: 卷九
+  type: section
+  level: 1
+- ref: {seq: 10, marker_id: KR4h0061_WYG_010-1a, span: [body, 0, 10907]}
+  label: 卷十
+  type: section
+  level: 1
+- ref: {seq: 11, marker_id: KR4h0061_WYG_011-1a, span: [body, 0, 10141]}
+  label: 卷十一
+  type: section
+  level: 1
+- ref: {seq: 12, marker_id: KR4h0061_WYG_012-1a, span: [body, 0, 14168]}
+  label: 卷十二
+  type: section
+  level: 1
+- ref: {seq: 13, marker_id: KR4h0061_WYG_013-1a, span: [body, 0, 15359]}
+  label: 卷十三
+  type: section
+  level: 1
+- ref: {seq: 14, marker_id: KR4h0061_WYG_014-1a, span: [body, 0, 11033]}
+  label: 卷十四
+  type: section
+  level: 1
+- ref: {seq: 15, marker_id: KR4h0061_WYG_015-1a, span: [body, 0, 10993]}
+  label: 卷十五
+  type: section
+  level: 1
+- ref: {seq: 16, marker_id: KR4h0061_WYG_016-1a, span: [body, 0, 11894]}
+  label: 卷十六
+  type: section
+  level: 1
+- ref: {seq: 17, marker_id: KR4h0061_WYG_017-1a, span: [body, 0, 10197]}
+  label: 卷十七
+  type: section
+  level: 1
+- ref: {seq: 18, marker_id: KR4h0061_WYG_018-1a, span: [body, 0, 15423]}
+  label: 卷十八
+  type: section
+  level: 1
+- ref: {seq: 19, marker_id: KR4h0061_WYG_019-1a, span: [body, 0, 12477]}
+  label: 卷十九
+  type: section
+  level: 1
+- ref: {seq: 20, marker_id: KR4h0061_WYG_020-1a, span: [body, 0, 4401]}
+  label: 卷二十
+  type: section
+  level: 1
+- ref: {seq: 21, marker_id: KR4h0061_WYG_021-1a, span: [body, 0, 11701]}
+  label: 卷二十一
+  type: section
+  level: 1
+- ref: {seq: 22, marker_id: KR4h0061_WYG_022-1a, span: [body, 0, 13599]}
+  label: 卷二十二
+  type: section
+  level: 1
+- ref: {seq: 23, marker_id: KR4h0061_WYG_023-1a, span: [body, 0, 11155]}
+  label: 卷二十三
+  type: section
+  level: 1
+- ref: {seq: 24, marker_id: KR4h0061_WYG_024-1a, span: [body, 0, 7412]}
+  label: 卷二十四
+  type: section
+  level: 1
+- ref: {seq: 25, marker_id: KR4h0061_WYG_025-1a, span: [body, 0, 11115]}
+  label: 卷二十五
+  type: section
+  level: 1
+- ref: {seq: 26, marker_id: KR4h0061_WYG_026-1a, span: [body, 0, 11184]}
+  label: 卷二十六
+  type: section
+  level: 1
+- ref: {seq: 27, marker_id: KR4h0061_WYG_027-1a, span: [body, 0, 6108]}
+  label: 卷二十七
+  type: section
+  level: 1
+- ref: {seq: 28, marker_id: KR4h0061_WYG_028-1a, span: [body, 0, 15066]}
+  label: 卷二十八
+  type: section
+  level: 1
+- ref: {seq: 29, marker_id: KR4h0061_WYG_029-1a, span: [body, 0, 15701]}
+  label: 卷二十九
+  type: section
+  level: 1
+- ref: {seq: 30, marker_id: KR4h0061_WYG_030-1a, span: [body, 0, 9154]}
+  label: 卷三十
+  type: section
+  level: 1
+- ref: {seq: 31, marker_id: KR4h0061_WYG_031-1a, span: [body, 0, 12428]}
+  label: 卷三十一
+  type: section
+  level: 1
+- ref: {seq: 32, marker_id: KR4h0061_WYG_032-1a, span: [body, 0, 10817]}
+  label: 卷三十二
+  type: section
+  level: 1
+- ref: {seq: 33, marker_id: KR4h0061_WYG_033-1a, span: [body, 0, 5429]}
+  label: 卷三十三
+  type: section
+  level: 1
+- ref: {seq: 34, marker_id: KR4h0061_WYG_034-1a, span: [body, 0, 12161]}
+  label: 卷三十四
+  type: section
+  level: 1
+- ref: {seq: 35, marker_id: KR4h0061_WYG_035-1a, span: [body, 0, 6227]}
+  label: 卷三十五
+  type: section
+  level: 1
+- ref: {seq: 36, marker_id: KR4h0061_WYG_036-1a, span: [body, 0, 12292]}
+  label: 卷三十六
+  type: section
+  level: 1
+- ref: {seq: 37, marker_id: KR4h0061_WYG_037-1a, span: [body, 0, 11818]}
+  label: 卷三十七
+  type: section
+  level: 1
+- ref: {seq: 38, marker_id: KR4h0061_WYG_038-1a, span: [body, 0, 3927]}
+  label: 卷三十八
+  type: section
+  level: 1
+- ref: {seq: 39, marker_id: KR4h0061_WYG_039-1a, span: [body, 0, 6428]}
+  label: 卷三十九
+  type: section
+  level: 1
+- ref: {seq: 40, marker_id: KR4h0061_WYG_040-1a, span: [body, 0, 5206]}
+  label: 卷四十
+  type: section
+  level: 1
+hash: sha256:58c0e4aaf6343a49a0d50168660ab5e340c3745f86d45b6995c765715015db89
